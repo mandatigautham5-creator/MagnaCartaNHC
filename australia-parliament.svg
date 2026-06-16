@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Parliament House Canberra</title>
+  <desc id="desc">An illustrated Parliament House in Canberra with a central flag mast.</desc>
+  <rect width="1200" height="800" fill="#d9e1dd"/>
+  <path d="M0 585 C220 500 400 610 610 548 C830 485 990 530 1200 478 V800 H0 Z" fill="#476b54"/>
+  <path d="M250 560 H950 L850 660 H350 Z" fill="#fffaf0" stroke="#191714" stroke-width="10"/>
+  <path d="M350 560 L600 405 L850 560 Z" fill="#d2bd90" stroke="#191714" stroke-width="10"/>
+  <rect x="420" y="558" width="360" height="74" fill="#355f7c" stroke="#191714" stroke-width="8"/>
+  <path d="M600 410 V112" stroke="#191714" stroke-width="12"/>
+  <path d="M600 116 L760 168 L600 220 Z" fill="#a33f2f" stroke="#191714" stroke-width="8"/>
+  <path d="M455 590 H745" stroke="#f6f0e4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M290 660 H910 L1010 735 H190 Z" fill="#d2bd90" stroke="#191714" stroke-width="8"/>
+  <text x="82" y="760" fill="#fffaf0" font-family="Georgia, serif" font-size="42" font-weight="700">Australia's inherited legal voice</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Magna Carta memorial at Runnymede</title>
+  <desc id="desc">An illustrated memorial pavilion in a green meadow.</desc>
+  <rect width="1200" height="800" fill="#dfe9df"/>
+  <path d="M0 520 C170 470 330 555 520 500 C730 438 930 510 1200 450 V800 H0 Z" fill="#476b54"/>
+  <path d="M0 610 C260 548 514 630 760 575 C930 536 1060 555 1200 520 V800 H0 Z" fill="#355f7c" opacity=".25"/>
+  <ellipse cx="600" cy="260" rx="315" ry="70" fill="#fffaf0" stroke="#191714" stroke-width="10"/>
+  <path d="M330 260 Q600 100 870 260" fill="#d2bd90" stroke="#191714" stroke-width="10"/>
+  <rect x="320" y="260" width="560" height="42" fill="#fffaf0" stroke="#191714" stroke-width="8"/>
+  <g fill="#fffaf0" stroke="#191714" stroke-width="8">
+    <rect x="380" y="296" width="48" height="270"/>
+    <rect x="500" y="296" width="48" height="270"/>
+    <rect x="652" y="296" width="48" height="270"/>
+    <rect x="772" y="296" width="48" height="270"/>
+  </g>
+  <rect x="500" y="420" width="200" height="150" fill="#f6f0e4" stroke="#191714" stroke-width="8"/>
+  <path d="M540 462 H660 M540 492 H660 M555 522 H645" stroke="#a33f2f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M270 570 H930 L880 638 H320 Z" fill="#d2bd90" stroke="#191714" stroke-width="8"/>
+  <path d="M230 638 H970 L910 705 H290 Z" fill="#efe1c7" stroke="#191714" stroke-width="8"/>
+  <text x="98" y="750" fill="#fffaf0" font-family="Georgia, serif" font-size="44" font-weight="700">Freedom under law</text>
+</svg>

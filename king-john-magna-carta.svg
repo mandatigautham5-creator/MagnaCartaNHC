@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">King John and the barons at Runnymede</title>
+  <desc id="desc">An illustrated medieval scene showing King John at a table with barons and a charter.</desc>
+  <rect width="1200" height="800" fill="#efe1c7"/>
+  <rect y="520" width="1200" height="280" fill="#476b54"/>
+  <path d="M0 520 C180 455 312 590 490 510 C695 418 858 550 1200 456 L1200 0 L0 0 Z" fill="#d9c79e"/>
+  <path d="M128 156 L598 74 L1060 156 L1000 214 L180 214 Z" fill="#8f3529"/>
+  <path d="M180 214 H1000 L950 532 H230 Z" fill="#c69a3a"/>
+  <path d="M235 214 H320 V532 H235 Z M460 214 H545 V532 H460 Z M680 214 H765 V532 H680 Z M900 214 H985 V532 H900 Z" fill="#f6f0e4" opacity=".88"/>
+  <rect x="420" y="460" width="350" height="110" rx="4" fill="#6d4a64"/>
+  <rect x="445" y="428" width="300" height="68" rx="4" fill="#fffaf0" stroke="#191714" stroke-width="8"/>
+  <path d="M478 456 H710 M478 478 H670" stroke="#a33f2f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="808" cy="360" r="66" fill="#f1c18a" stroke="#191714" stroke-width="8"/>
+  <path d="M746 520 L870 520 L850 392 Q808 448 766 392 Z" fill="#a33f2f" stroke="#191714" stroke-width="8"/>
+  <path d="M760 330 Q808 270 856 330" fill="#6d4a64" stroke="#191714" stroke-width="8"/>
+  <path d="M800 424 L838 466 L798 466" fill="none" stroke="#f6f0e4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#191714" stroke-width="8">
+    <circle cx="272" cy="354" r="48" fill="#d8a06a"/>
+    <path d="M214 520 L330 520 L310 410 Q272 454 234 410 Z" fill="#355f7c"/>
+    <circle cx="368" cy="340" r="48" fill="#d8a06a"/>
+    <path d="M310 520 L426 520 L406 396 Q368 440 330 396 Z" fill="#476b54"/>
+    <circle cx="176" cy="380" r="44" fill="#d8a06a"/>
+    <path d="M122 520 L230 520 L210 430 Q176 464 142 430 Z" fill="#6d4a64"/>
+  </g>
+  <g stroke="#191714" stroke-width="8">
+    <circle cx="946" cy="360" r="46" fill="#d8a06a"/>
+    <path d="M892 520 L1000 520 L982 410 Q946 454 910 410 Z" fill="#355f7c"/>
+    <path d="M1010 328 L1060 250 L1110 328 Z" fill="#f6f0e4"/>
+    <circle cx="1060" cy="378" r="42" fill="#d8a06a"/>
+    <path d="M1010 520 L1110 520 L1092 425 Q1060 456 1028 425 Z" fill="#f6f0e4"/>
+  </g>
+  <path d="M90 610 C242 568 348 635 500 602 C702 558 830 642 1110 596" fill="none" stroke="#2d2520" stroke-width="10" opacity=".35"/>
+  <text x="74" y="724" fill="#fffaf0" font-family="Georgia, serif" font-size="46" font-weight="700">Runnymede, 1215</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Medieval cathedral interior</title>
+  <desc id="desc">An illustrated cathedral nave representing the voice of the church.</desc>
+  <rect width="1200" height="800" fill="#efe1c7"/>
+  <rect x="70" y="570" width="1060" height="160" fill="#d2bd90"/>
+  <path d="M120 620 C250 490 290 270 370 110 C450 270 490 490 620 620 Z" fill="#6d4a64" opacity=".22"/>
+  <path d="M580 620 C710 490 750 270 830 110 C910 270 950 490 1080 620 Z" fill="#6d4a64" opacity=".22"/>
+  <path d="M330 690 V260 Q330 170 410 124 Q490 170 490 260 V690" fill="#f6f0e4" stroke="#191714" stroke-width="10"/>
+  <path d="M710 690 V260 Q710 170 790 124 Q870 170 870 260 V690" fill="#f6f0e4" stroke="#191714" stroke-width="10"/>
+  <path d="M490 300 H710" stroke="#191714" stroke-width="10"/>
+  <path d="M250 690 V355 Q250 285 310 250 Q370 285 370 355 V690" fill="#fffaf0" stroke="#191714" stroke-width="8" opacity=".9"/>
+  <path d="M830 690 V355 Q830 285 890 250 Q950 285 950 355 V690" fill="#fffaf0" stroke="#191714" stroke-width="8" opacity=".9"/>
+  <path d="M535 690 V330 Q535 240 600 198 Q665 240 665 330 V690" fill="#355f7c" stroke="#191714" stroke-width="10"/>
+  <path d="M600 222 V690 M552 385 H648" stroke="#f6f0e4" stroke-width="12" opacity=".85"/>
+  <rect x="160" y="680" width="880" height="34" fill="#476b54"/>
+  <path d="M180 170 H1020" stroke="#c69a3a" stroke-width="16" stroke-linecap="round"/>
+  <text x="75" y="755" fill="#2d2520" font-family="Georgia, serif" font-size="42" font-weight="700">The Church's voice</text>
+</svg>

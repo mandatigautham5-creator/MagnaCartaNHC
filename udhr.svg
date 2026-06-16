@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Universal Declaration of Human Rights</title>
+  <desc id="desc">An illustrated human rights declaration poster held up against a dark background.</desc>
+  <rect width="1200" height="800" fill="#2d2520"/>
+  <circle cx="965" cy="200" r="170" fill="#355f7c" opacity=".6"/>
+  <rect x="245" y="92" width="620" height="590" rx="8" fill="#fffaf0" stroke="#191714" stroke-width="12" transform="rotate(-7 555 387)"/>
+  <text x="300" y="168" fill="#191714" font-family="Georgia, serif" font-size="44" font-weight="700" transform="rotate(-7 555 387)">Universal Declaration</text>
+  <text x="314" y="222" fill="#a33f2f" font-family="Georgia, serif" font-size="52" font-weight="700" transform="rotate(-7 555 387)">of Human Rights</text>
+  <g stroke="#476b54" stroke-width="12" stroke-linecap="round" transform="rotate(-7 555 387)">
+    <path d="M315 290 H752"/>
+    <path d="M315 330 H790"/>
+    <path d="M315 370 H740"/>
+    <path d="M315 410 H792"/>
+    <path d="M315 450 H705"/>
+    <path d="M315 490 H775"/>
+    <path d="M315 530 H735"/>
+    <path d="M315 570 H790"/>
+  </g>
+  <path d="M210 640 C305 610 370 625 454 690" fill="none" stroke="#f6f0e4" stroke-width="52" stroke-linecap="round"/>
+  <path d="M806 664 C900 612 980 602 1060 646" fill="none" stroke="#f6f0e4" stroke-width="52" stroke-linecap="round"/>
+  <text x="70" y="744" fill="#fffaf0" font-family="Georgia, serif" font-size="42" font-weight="700">Rights written for the world</text>
+</svg>

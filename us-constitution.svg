@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">United States Constitution</title>
+  <desc id="desc">An illustrated parchment page with constitutional text lines and a quill.</desc>
+  <rect width="1200" height="800" fill="#355f7c"/>
+  <path d="M260 86 H850 C910 86 958 134 958 194 V714 H318 C258 714 210 666 210 606 V136 C210 108 232 86 260 86 Z" fill="#fffaf0" stroke="#191714" stroke-width="12"/>
+  <path d="M282 170 H802 M282 230 H860 M282 290 H840 M282 350 H828 M282 410 H790 M282 470 H854 M282 530 H748" stroke="#a33f2f" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+  <text x="282" y="135" fill="#191714" font-family="Georgia, serif" font-size="54" font-weight="700">We the People</text>
+  <path d="M800 620 C910 500 1010 340 1082 118 C906 214 774 354 706 536 Z" fill="#f6f0e4" stroke="#191714" stroke-width="10"/>
+  <path d="M715 548 L610 668" stroke="#191714" stroke-width="18" stroke-linecap="round"/>
+  <path d="M820 588 C858 610 900 624 940 628" fill="none" stroke="#c69a3a" stroke-width="12" stroke-linecap="round"/>
+  <text x="78" y="742" fill="#fffaf0" font-family="Georgia, serif" font-size="42" font-weight="700">Due process and constitutional limits</text>
+</svg>
